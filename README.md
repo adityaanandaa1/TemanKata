@@ -1,12 +1,11 @@
 <div align="center">
 
-TemanraKat# ####
-— Dyslexia-Friendly Interactive Learning App
+# TemanKata
+### Dyslexia-Friendly Interactive Learning App
 
-**Aplikasi skrining awal dan media belajar interaktif berbasis multisensori untuk membantu anak disleksia belajar membaca, menulis, dan memahami urutan tanpa tekana-FIGMA)
+**Aplikasi skrining awal dan media belajar interaktif berbasis multisensori untuk membantu anak disleksia belajar membaca, menulis, dan memahami urutan tanpa kana-FIGMA)
 [![Prototype](https://img.shields.io/badge/Interactive-Prototype-2E6F5E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.cohttps://www.figma.com/proto/iYkASw6FdT1fqkox5KmmDq/IMK?node-id=0-1&p=f&t=BNzBEFU5ndFs3crm-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=39%3A11ROTOTYPE)
-[![Accessibility](https://img.shields.io/badge/Accessibility-Dyslexia--Friendly-1E4E79?style=for-the-badge)](#desain-aksesibilitas--ergonomi-visual)
-[![Status](https://img.shields.io/badge/Status-UI%2FUX%20Ready%20for%20Code-FFB703?style=for-the-badge)](#roadmap-pengembangan)
+[![Accessibility](https://img.shields.io/badge/Accessibility-Dyslexia--Friendly-1E4E79?style=for-the-badge)](#desain-aksesibilitas--ergonongembangan)
 
 </div>
 
