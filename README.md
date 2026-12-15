@@ -33,7 +33,7 @@ Seluruh layar dirancang dengan target sentuh (*touch target*) besar, rasio kontr
 
 ## Fitur Utama
 
-* **Screening Test Adaptif:**  yaitu valuasi awal pada lima aspek dasar—*Membaca, Menul s, Orientasi, Urutan,* dan *Angka*—untuk memetakan profil kemampuan anak dan menyusun rekomendasi materi.
+* **Screening Test Adaptif:** Evaluasi awal pada lima aspek dasar yaitu *Membaca, Menulis, Orientasi, Urutan,* dan *Angka* untuk memetakan profil kemampuan anak dan menyusun rekomendasi materi.
 * **Bantuan Belajar Bertahap:** Penyampaian materi dari unit terkecil (huruf → suku kata → kata → makna kata) yang dilengkapi mekanisme *resume state* agar anak bisa melanjutkan belajar kapan saja.
 * **Latihan Progresif (*Progressive Unlocking*):** Soal interaktif berbasis audio dan visual dengan sistem gembok berjenjang sehingga anak tidak langsung dibebani materi yang terlalu sulit.
 * **Umpan Balik *Non-Punitive*:** Menghindari label negatif seperti "Salah" dan menggantinya dengan dorongan suportif ("Kurang Tepat" + opsi "Coba Lagi" atau "Review Materi") untuk menjaga kepercayaan diri anak.
