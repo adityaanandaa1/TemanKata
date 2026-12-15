@@ -1,11 +1,12 @@
 <div align="center">
 
 # TemanKata
-### Dyslexia-Friendly Interactive Learning AppAp
+### Dyslexia-Friendly Interactive Learning App
 
-**Aplikasi skrining awal dan media belajar interaktif berbasis multisensori untuk membantu anak disleksia belajar membaca, menulis, dan memahami urutan tanpa kana-FIGMA)
-[![Prototype](https://img.shields.io/badge/Interactive-Prototype-2E6F5E?style=for-the-badge&logo=figma&logoColhttps://www.figma.com/proto/iYkASw6FdT1fqkox5KmmDq/IMK?node-id=0-1&t=BNzBEFU5ndFs3crm-1A11ROTOTYPE)
-[![Accessibility](https://img.shields.io/badge/Accessibility-Dyslexia--Friendly-1E4E79?style=for-the-badge)](#desain-aksesibilitas--ergonongembangan)
+**Aplikasi skrining awal dan media belajar interaktif berbasis multisensori untuk membantu anak disleksia belajar membaca, menulis, dan memahami urutan tanpa tekanan.**
+
+[![Prototype](https://img.shields.io/badge/Interactive-Prototype-2E6F5E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/proto/iYkASw6FdT1fqkox5KmmDq/IMK?node-id=0-1&t=BNzBEFU5ndFs3crm-1)
+[![Accessibility](https://img.shields.io/badge/Accessibility-Dyslexia--Friendly-1E4E79?style=for-the-badge)](#desain-aksesibilitas--ergonomi-visual)
 
 </div>
 
@@ -13,7 +14,7 @@
 
 ## Ringkasan Proyek
 
-Metode belajar dan identifikasi disleksia konvensional umumnya terlalu padat teks (*text-heavy*) dan terasa seperti ujian formal, sehingga memicu kecemasan serta kelelahan kognTeman pada anak. **SuraKata** dirancang dengan pendekatan *User-Centered Design* dan *Structured Literacy* untuk mengubah proses skrining dan belajar menjadi aktivitas bertahap yang tenang, visual, dan didukung audio.
+Metode belajar dan identifikasi disleksia konvensional umumnya terlalu padat teks (*text-heavy*) dan terasa seperti ujian formal, sehingga memicu kecemasan serta kelelahan kognitif pada anak. **TemanKata** dirancang dengan pendekatan *User-Centered Design* dan *Structured Literacy* untuk mengubah proses skrining dan belajar menjadi aktivitas bertahap yang tenang, visual, dan didukung audio.
 
 Repositori ini saat ini memuat aset perancangan antarmuka (UI/UX) dari Figma sebagai fondasi sebelum masuk ke tahap implementasi kode aplikasi mobile.
 
@@ -32,7 +33,7 @@ Seluruh layar dirancang dengan target sentuh (*touch target*) besar, rasio kontr
 
 ## Fitur Utama
 
-* **Screening Test Adaptif:* yaitu Evaluasi awal pada lima aspek dasar—*Membaca, Men lis, Orientasi, Urutan,* dan *Angka*—untuk memetakan profil kemampuan anak dan menyusun rekomendasi materi.
+* **Screening Test Adaptif:** Evaluasi awal pada lima aspek dasar—*Membaca, Menulis, Orientasi, Urutan,* dan *Angka*—untuk memetakan profil kemampuan anak dan menyusun rekomendasi materi.
 * **Bantuan Belajar Bertahap:** Penyampaian materi dari unit terkecil (huruf → suku kata → kata → makna kata) yang dilengkapi mekanisme *resume state* agar anak bisa melanjutkan belajar kapan saja.
 * **Latihan Progresif (*Progressive Unlocking*):** Soal interaktif berbasis audio dan visual dengan sistem gembok berjenjang sehingga anak tidak langsung dibebani materi yang terlalu sulit.
 * **Umpan Balik *Non-Punitive*:** Menghindari label negatif seperti "Salah" dan menggantinya dengan dorongan suportif ("Kurang Tepat" + opsi "Coba Lagi" atau "Review Materi") untuk menjaga kepercayaan diri anak.
@@ -67,10 +68,11 @@ Menghindari warna *pure white* (`#FFFFFF`) dan *pure black* (`#000000`) untuk me
 Aset desain diisolasi di dalam folder `design/` agar direktori *root* tetap bersih untuk inisialisasi kode aplikasi pada fase berikutnya.
 
 ```text
-surakata-app/
+TemanKata/
 ├── design/
 │   ├── source/          # Backup file mentah Figma (.fig)
 │   ├── screens/         # Ekspor layar UI beresolusi 2x (.png)
 │   └── icons/           # Aset vektor mentah siap pakai (.svg)
 ├── docs/                # Dokumentasi riset UX, persona, & user journey
 └── README.md
+```
